@@ -1,5 +1,5 @@
 # Index
 * Design
-    * Design 1
+    * [[Solution Architecture|wiki/Solution-Architecture]]
 * Notes
     * Notes 1
