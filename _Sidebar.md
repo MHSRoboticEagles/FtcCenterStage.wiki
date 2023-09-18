@@ -5,5 +5,8 @@
 * [[Solution Architecture|Solution-Architecture]]
 </details>
 
-* Notes
-    * Notes 1
+<details>
+  <summary>Notes</summary>
+
+* Notes 1
+</details>
