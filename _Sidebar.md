@@ -1,5 +1,5 @@
 # Index
 * Design
-** Design 1
+    * Design 1
 * Notes
-** Notes 1
+    * Notes 1
