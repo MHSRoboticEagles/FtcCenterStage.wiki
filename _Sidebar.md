@@ -3,6 +3,7 @@
   <summary>Design</summary>
 
 * [[Solution Architecture|Solution-Architecture]]
+* [[Software Architecture|Software-Architecture]]
 </details>
 
 <details>
