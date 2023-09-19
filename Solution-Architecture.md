@@ -1,1 +1,0 @@
-Organization of the whole solution
